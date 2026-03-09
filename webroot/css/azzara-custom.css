@@ -1,0 +1,120 @@
+.currency-spinner
+{
+    top: 47px;
+    right: 30px;
+}
+
+.currency-spinner > i
+{
+    font-size: 17px;
+    opacity: 0.5;
+    display: none;
+}
+
+.td-spinner
+{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.td-spinner > i
+{
+    font-size: 17px;
+    opacity: 0.5;
+    display: none;
+}
+
+.spinner-rotate
+{
+    animation: spin 1.5s infinite ease-in-out;
+}
+
+.fade-currency
+{
+    animation: fade-currency-animation 0.9s infinite ease-in-out;
+}
+
+.product-increase-button
+{
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.product-decrease-button
+{
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.product-qty
+{
+
+}
+
+.product-increase-button > i, .product-decrease-button > i
+{
+    color: #525354;
+}
+
+.product-limit-button
+{
+    color: #b1b1b1;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes fade-currency-animation {
+    0% {
+        opacity: 0.3;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.billing-cycle-disabled-bg
+{
+    background-color: rgba(241, 241, 241, 0.60);
+}
+
+/**
+    Cursors
+ */
+
+.cursor-default
+{
+    cursor: default !important;
+}
+
+
+/**
+    custom utilities
+ */
+.h-unset
+{
+    height: unset !important;
+}
+
+.px-10
+{
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+.character-length-message
+{
+    font-size: 11px;
+    color: #232323;
+    opacity: 0.5;
+    font-style: italic;
+}

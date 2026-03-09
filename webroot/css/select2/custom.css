@@ -1,0 +1,63 @@
+.select2.select2-container.select2-container--default
+{
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ebedf2;
+    border-radius: 0.25rem;
+    transition: border-color 0.15s ease-in-out,box-shadow 0.15s ease-in-out;
+    font-size: 13px;
+    padding: 0.6rem 1rem;
+    width: 100% !important;
+}
+
+.select2-container .select2-selection--single
+{
+    height: initial;
+}
+
+.select2-container--default .select2-selection--single
+{
+    border: none;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered
+{
+    line-height: normal;
+    padding-left: 0;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 0 !important;
+    position: absolute;
+    top: 50%;
+    right: 1px;
+    width: 20px;
+}
+
+.select2-container--open .select2-dropdown--below
+{
+    border: 1px solid #ebedf2 !important;
+}
+
+.select2-search__field
+{
+    border: 1px solid #ebedf2 !important;
+}
+
+.select2-result-item
+{
+    padding: 0 5px !important;
+}
+
+.select2-result-item > .client-fullname
+{
+    font-size: 11px;
+}
+
+.select2-result-item > .client-email
+{
+    font-size: 9px;
+    opacity: 0.7;
+}

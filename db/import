@@ -1,0 +1,22 @@
+#!/bin/sh
+
+# Variables
+MARIADB_ROOT_PASSWORD="${MARIADB_ROOT_PASSWORD}"
+
+# Waiting for mysql server availability
+until mariadb -u root -p$MARIADB_ROOT_PASSWORD -e ";" > /dev/null 2>&1; do
+  echo "MariaDB is unavailable - sleeping"
+  sleep 1
+done
+
+# Mysql server available message
+echo "MariaDB is up - importing database"
+sleep 1
+
+# Import inventory database
+if mariadb -u root -p$MARIADB_ROOT_PASSWORD ${MARIADB_DATABASE}< /tmp/database.sql; then
+  echo "Database importing successfully"
+  rm /tmp/database.sql
+else
+  echo "Oops!, an error. Database has been not importing."
+fi

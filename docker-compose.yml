@@ -1,0 +1,40 @@
+version: "3"
+
+services:
+    app:
+        build:
+            context: .
+            dockerfile: Dockerfile
+        container_name: cake5_gym
+        ports:
+            - "${APP_PORT:-80}:5673"
+        volumes:
+            - .:/var/www/html
+        networks:
+            - cake5_gym
+        depends_on:
+            - db
+        command: sh -c "composer install --no-interaction && bin/cake server -H 0.0.0.0 -p 5673"
+
+    db:
+        build:
+            context: ./db
+            dockerfile: Dockerfile
+        container_name: cake5_gym_db
+        ports:
+            - "${FORWARD_DB_PORT:-3306}:3306"
+        environment:
+            MARIADB_ROOT_PASSWORD: "${DB_PASS}"
+            MARIADB_DATABASE: "${DB_NAME}"
+        volumes:
+            - 'gym-mariadb:/var/lib/mysql'
+        networks:
+            - cake5_gym
+
+networks:
+    cake5_gym:
+        external: true
+
+volumes:
+    gym-mariadb:
+        driver: local

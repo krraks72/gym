@@ -1,0 +1,24 @@
+
+# POLICY MESSAGES
+
+msgid "Your user does not have permission to execute this resource."
+msgstr "Tu usuario no tiene permiso para ejecutar este recurso."
+
+msgid "user"
+msgstr "usuario"
+
+msgid "The {0} has been created."
+msgstr "El {0} ha sido creado."
+
+msgid "The email <strong>{0}</strong> is already registered."
+msgstr "El correo <strong>{0}</strong> ya se encuentra registrado."
+
+msgid "The {0} could not be created. Please try again"
+msgstr "El {0} no pudo ser creado. Por favor intente nuevamente."
+
+#msgctxt "female es_ES"
+#msgid "The {0} has been updated."
+#msgstr "La {0} ha sido actualizada."
+
+#msgid "The {0} has been updated."
+#msgstr "El {0} ha sido actualizado."

@@ -1,0 +1,29 @@
+# Read...
+# In the file date.po, translations related to dates will be stored.
+# Will be defined as follows:
+# __d('date', 'Sunday')
+#
+
+#msgid "Sunday"
+#msgstr "Domingo"
+
+#msgid "Monday"
+#msgstr "Lunes"
+
+#msgid "Tuesday"
+#msgstr "Martes"
+
+#msgid "Wednesday"
+#msgstr "Miércoles"
+
+#msgid "Thursday"
+#msgstr "Jueves"
+
+#msgid "Friday"
+#msgstr "Viernes"
+
+#msgid "Saturday"
+#msgstr "Sábado"
+
+#msgid "January"
+#msgstr "Enero"

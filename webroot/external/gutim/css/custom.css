@@ -1,0 +1,24 @@
+.trainer-section .owl-item.active
+{
+    height: 450px !important;
+}
+.trainer-section
+{
+    padding-bottom: 100px !important;
+}
+
+/**
+    Datepicker
+ */
+
+.ui-datepicker .ui-widget-header
+{
+    background: unset;
+}
+
+.ui-datepicker .ui-datepicker-header
+{
+    background: -webkit-gradient(linear, left top, right top, from(#eb3c5a), to(#f67831));
+    background: -o-linear-gradient(left, #eb3c5a, #f67831);
+    background: linear-gradient(to right, #eb3c5a, #f67831);
+}
