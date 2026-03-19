@@ -3,6 +3,10 @@ The main branch is the 'develop' branch that includes the updates where it was m
 <br>
 When the necessary tests have been carried out, the `merge` corresponding to the `main` branch will be carried out.
 
+Credenciales de super administrador
+👤 Usuario: admin@gym.org
+🔒 Contraseña: 123456
+
 ## Installation
 
 * [Docker installation](#Docker-installation)
